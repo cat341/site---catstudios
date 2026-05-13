@@ -1,0 +1,11 @@
+h1{
+    color: blue;
+    text-align: center;
+    font-family: "Comic Sans MS", sans-serif;
+}
+h4{
+    color: red;
+    text-align: left;
+    font-family: "Comic Sans MS", sans-serif;
+    text-decoration: underline;
+}
